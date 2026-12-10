@@ -27,3 +27,7 @@ A hidden-object game set across different eras of a world increasingly inhabited
 - [Studio website](https://github.com/novailha/novailha.github.io)
 
 <!-- END GENERATED REPOSITORY DIRECTORY -->
+
+## Translation contributions
+
+- [Steamworks translations](https://github.com/novailha/robots-everywhere-steamworks-translations) (private repository, access required)
