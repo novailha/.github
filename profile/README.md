@@ -18,6 +18,10 @@ A hidden-object game set across different eras of a world increasingly inhabited
 
 ## Public repositories
 
+### Community
+
+- [Community discussions](https://github.com/novailha/community)
+
 ### Game assets
 
 - [Public Steam assets](https://github.com/novailha/robots-everywhere-steam-assets)
